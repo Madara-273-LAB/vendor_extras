@@ -167,7 +167,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     SwitchSmile \
-    NOSAtmosphereEffect
+    NOSAtmosphereEffect \
+    DeltaIconPack
 
 ifeq ($(TARGET_CUSTOM_UDFPS),true)
     PRODUCT_PACKAGES += \
