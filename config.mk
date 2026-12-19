@@ -142,6 +142,7 @@ PRODUCT_PACKAGES += \
     ClockFontNtype82Overlay \
     ClockFontSubwayOverlay \
     FontGoogleSansFlexOverlay \
+    FontSamsungOneOverlay \
     FontExtFontOverlay
 
 PRODUCT_PACKAGES += \
